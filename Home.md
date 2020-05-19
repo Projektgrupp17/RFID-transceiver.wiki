@@ -1,17 +1,17 @@
-Project links
+# Overview
+This is the introductory page of the wiki of the RFID-transceiver component. The purpose of this wiki is to provide a comprehensive yet compact documentation for both developers and regular users alike to make use of this component.
 
-[Webapp admin](https://backofficemarket.herokuapp.com/)
+This wiki is continuously referenced in the "root" technical document which can be found here: 
 
-[Webapp display](https://iot-ad-presenter.herokuapp.com/)
+For many use cases the [README](https://github.com/Projektgrupp17/RFID-transceiver) file for this component may be sufficient.
 
-[Organization](https://github.com/Projektgrupp17)
+## Documentation
+Below is an overview over the documentation which links to its various sections.
 
-[Workboard #3](https://app.lucidchart.com/documents/view/948372d3-95ca-4ff7-8a3a-03aec10dd681/0_0)
-
-[Workboard #4](https://app.lucidchart.com/documents/view/948372d3-95ca-4ff7-8a3a-03aec10dd681/0_0)
-
-[Trello](https://trello.com/b/lEbJOy9C/sprint-4)
-
-[Drive](https://drive.google.com/drive/folders/15fDspGzucNuEB19fCi09k9eqmnwHIb-l?usp=sharing)
-
-[Lucidchart](https://app.lucidchart.com/invitations/accept/d226ab0c-2732-4d94-8872-1f4399e67623)
+1. Vision
+2. Architecture
+3. Implementation
+4. Installation/removal
+5. Tests
+6. Areas of improvement
+7. Sustainability/ethics
